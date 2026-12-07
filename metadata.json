@@ -1,0 +1,6 @@
+{
+  "name": "Cinnmx",
+  "description": "Fast, ad-free Apple-inspired streaming and offline cinema app for movies, series, and anime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
